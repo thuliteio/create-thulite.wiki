@@ -1,7 +1,4 @@
-
-## Test scripts (npm)
-
-### basic-starter
+## basic-starter
 
 ```bash
 npm create hyas@latest basic-starter -- --template basic-starter && cd basic-starter && npm install && npm run dev
@@ -11,7 +8,7 @@ npm create hyas@latest basic-starter -- --template basic-starter && cd basic-sta
 npm run build && npm run preview
 ```
 
-### basic-starter-rec
+## basic-starter-rec
 
 ```bash
 npm create hyas@latest basic-starter-rec -- --template basic-starter-rec && cd basic-starter-rec && npm install && npm run dev
@@ -21,7 +18,7 @@ npm create hyas@latest basic-starter-rec -- --template basic-starter-rec && cd b
 npm run build && npm run preview
 ```
 
-### bolt
+## bolt
 
 ```bash
 npm create hyas@latest bolt -- --template bolt && cd bolt && npm install && npm run dev
@@ -31,7 +28,7 @@ npm create hyas@latest bolt -- --template bolt && cd bolt && npm install && npm 
 npm run build && npm run preview
 ```
 
-### tailwindcss-starter
+## tailwindcss-starter
 
 ```bash
 npm create hyas@latest tailwindcss-starter -- --template tailwindcss-starter && cd tailwindcss-starter && npm install && npm run dev
@@ -41,7 +38,7 @@ npm create hyas@latest tailwindcss-starter -- --template tailwindcss-starter && 
 npm run build && npm run preview
 ```
 
-### tailwindcss-starter-rec
+## tailwindcss-starter-rec
 
 ```bash
 npm create hyas@latest tailwindcss-starter-rec -- --template tailwindcss-starter-rec && cd tailwindcss-starter-rec && npm install && npm run dev
@@ -51,7 +48,7 @@ npm create hyas@latest tailwindcss-starter-rec -- --template tailwindcss-starter
 npm run build && npm run preview
 ```
 
-### bootstrap-starter
+## bootstrap-starter
 
 ```bash
 npm create hyas@latest bootstrap-starter -- --template bootstrap-starter && cd bootstrap-starter && npm install && npm run dev
@@ -61,7 +58,7 @@ npm create hyas@latest bootstrap-starter -- --template bootstrap-starter && cd b
 npm run build && npm run preview
 ```
 
-### bootstrap-starter-rec
+## bootstrap-starter-rec
 
 ```bash
 npm create hyas@latest bootstrap-starter-rec -- --template bootstrap-starter-rec && cd bootstrap-starter-rec && npm install && npm run dev
@@ -71,7 +68,7 @@ npm create hyas@latest bootstrap-starter-rec -- --template bootstrap-starter-rec
 npm run build && npm run preview
 ```
 
-### doks
+## doks
 
 ```bash
 npm create hyas@latest doks -- --template doks && cd doks && npm install && npm run dev
