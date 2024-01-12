@@ -5,7 +5,7 @@ npm create hyas@latest basic-starter -- --template basic-starter && cd basic-sta
 ```
 
 ```bash
-npm run build && npm run preview
+npm run lint && npm run build && npm run preview
 ```
 
 ## basic-starter-rec
@@ -15,7 +15,7 @@ npm create hyas@latest basic-starter-rec -- --template basic-starter-rec && cd b
 ```
 
 ```bash
-npm run build && npm run preview
+npm run lint && npm run build && npm run preview
 ```
 
 ## bolt
@@ -25,7 +25,7 @@ npm create hyas@latest bolt -- --template bolt && cd bolt && npm install && npm 
 ```
 
 ```bash
-npm run build && npm run preview
+npm run lint && npm run build && npm run preview
 ```
 
 ## tailwindcss-starter
@@ -35,7 +35,7 @@ npm create hyas@latest tailwindcss-starter -- --template tailwindcss-starter && 
 ```
 
 ```bash
-npm run build && npm run preview
+npm run lint && npm run build && npm run preview
 ```
 
 ## tailwindcss-starter-rec
@@ -45,7 +45,7 @@ npm create hyas@latest tailwindcss-starter-rec -- --template tailwindcss-starter
 ```
 
 ```bash
-npm run build && npm run preview
+npm run lint && npm run build && npm run preview
 ```
 
 ## bootstrap-starter
@@ -55,7 +55,7 @@ npm create hyas@latest bootstrap-starter -- --template bootstrap-starter && cd b
 ```
 
 ```bash
-npm run build && npm run preview
+npm run lint && npm run build && npm run preview
 ```
 
 ## bootstrap-starter-rec
@@ -65,7 +65,7 @@ npm create hyas@latest bootstrap-starter-rec -- --template bootstrap-starter-rec
 ```
 
 ```bash
-npm run build && npm run preview
+npm run lint && npm run build && npm run preview
 ```
 
 ## doks
@@ -75,5 +75,5 @@ npm create hyas@latest doks -- --template doks && cd doks && npm install && npm 
 ```
 
 ```bash
-npm run build && npm run preview
+npm run lint && npm run build && npm run preview
 ```
