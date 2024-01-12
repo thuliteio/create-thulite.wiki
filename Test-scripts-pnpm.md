@@ -5,7 +5,7 @@ pnpm create hyas@latest basic-starter -- --template basic-starter && cd basic-st
 ```
 
 ```bash
-pnpm build && pnpm preview
+pnpm lint && pnpm build && pnpm preview
 ```
 
 ## basic-starter-rec
@@ -15,7 +15,7 @@ pnpm create hyas@latest basic-starter-rec -- --template basic-starter-rec && cd 
 ```
 
 ```bash
-pnpm build && pnpm preview
+pnpm lint && pnpm build && pnpm preview
 ```
 
 ## bolt
@@ -25,7 +25,7 @@ pnpm create hyas@latest bolt -- --template bolt && cd bolt && pnpm install && pn
 ```
 
 ```bash
-pnpm build && pnpm preview
+pnpm lint && pnpm build && pnpm preview
 ```
 
 ## tailwindcss-starter
@@ -35,7 +35,7 @@ pnpm create hyas@latest tailwindcss-starter -- --template tailwindcss-starter &&
 ```
 
 ```bash
-pnpm build && pnpm preview
+pnpm lint && pnpm build && pnpm preview
 ```
 
 ## tailwindcss-starter-rec
@@ -45,7 +45,7 @@ pnpm create hyas@latest tailwindcss-starter-rec -- --template tailwindcss-starte
 ```
 
 ```bash
-pnpm build && pnpm preview
+pnpm lint && pnpm build && pnpm preview
 ```
 
 ## bootstrap-starter
@@ -55,7 +55,7 @@ pnpm create hyas@latest bootstrap-starter -- --template bootstrap-starter && cd 
 ```
 
 ```bash
-pnpm build && pnpm preview
+pnpm lint && pnpm build && pnpm preview
 ```
 
 ## bootstrap-starter-rec
@@ -65,7 +65,7 @@ pnpm create hyas@latest bootstrap-starter-rec -- --template bootstrap-starter-re
 ```
 
 ```bash
-pnpm build && pnpm preview
+pnpm lint && pnpm build && pnpm preview
 ```
 
 ## doks
@@ -75,5 +75,5 @@ pnpm create hyas@latest doks -- --template doks && cd doks && pnpm install && pn
 ```
 
 ```bash
-pnpm build && pnpm preview
+pnpm lint && pnpm build && pnpm preview
 ```
