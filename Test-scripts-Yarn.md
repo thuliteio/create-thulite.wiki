@@ -5,7 +5,7 @@ yarn create hyas basic-starter -- --template basic-starter && cd basic-starter &
 ```
 
 ```bash
-yarn run build && yarn run preview
+yarn run lint && yarn run build && yarn run preview
 ```
 
 ## basic-starter-rec
@@ -15,7 +15,7 @@ yarn create hyas basic-starter-rec -- --template basic-starter-rec && cd basic-s
 ```
 
 ```bash
-yarn run build && yarn run preview
+yarn run lint && yarn run build && yarn run preview
 ```
 
 ## bolt
@@ -25,7 +25,7 @@ yarn create hyas bolt -- --template bolt && cd bolt && yarn install && yarn run 
 ```
 
 ```bash
-yarn run build && yarn run preview
+yarn run lint && yarn run build && yarn run preview
 ```
 
 ## tailwindcss-starter
@@ -35,7 +35,7 @@ yarn create hyas tailwindcss-starter -- --template tailwindcss-starter && cd tai
 ```
 
 ```bash
-yarn run build && yarn run preview
+yarn run lint && yarn run build && yarn run preview
 ```
 
 ## tailwindcss-starter-rec
@@ -45,7 +45,7 @@ yarn create hyas tailwindcss-starter-rec -- --template tailwindcss-starter-rec &
 ```
 
 ```bash
-yarn run build && yarn run preview
+yarn run lint && yarn run build && yarn run preview
 ```
 
 ## bootstrap-starter
@@ -55,7 +55,7 @@ yarn create hyas bootstrap-starter -- --template bootstrap-starter && cd bootstr
 ```
 
 ```bash
-yarn run build && yarn run preview
+yarn run lint && yarn run build && yarn run preview
 ```
 
 ## bootstrap-starter-rec
@@ -65,7 +65,7 @@ yarn create hyas bootstrap-starter-rec -- --template bootstrap-starter-rec && cd
 ```
 
 ```bash
-yarn run build && yarn run preview
+yarn run lint && yarn run build && yarn run preview
 ```
 
 ## doks
@@ -75,5 +75,5 @@ yarn create hyas doks -- --template doks && cd doks && yarn install && yarn run 
 ```
 
 ```bash
-yarn run build && yarn run preview
+yarn run lint && yarn run build && yarn run preview
 ```
